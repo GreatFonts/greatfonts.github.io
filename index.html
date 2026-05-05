@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Creative Fabrica — Fonts &amp; Graphics</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: #0f0f0f;
+      color: #f0f0f0;
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      padding: 48px 20px 32px;
+      background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+      border-bottom: 1px solid #2a2a4a;
+    }
+
+    header h1 {
+      font-size: clamp(1.8rem, 5vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.5px;
+      background: linear-gradient(90deg, #e96cff, #7b61ff, #00c6ff);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      font-size: clamp(0.95rem, 2.5vw, 1.15rem);
+      color: #aaa;
+      max-width: 560px;
+      margin: 0 auto 24px;
+      line-height: 1.6;
+    }
+
+    .cta-btn {
+      display: inline-block;
+      padding: 14px 36px;
+      background: linear-gradient(90deg, #e96cff, #7b61ff);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 50px;
+      font-size: 1rem;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      transition: transform 0.2s, box-shadow 0.2s;
+      box-shadow: 0 4px 24px rgba(123, 97, 255, 0.4);
+    }
+
+    .cta-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(123, 97, 255, 0.6);
+    }
+
+    main {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 48px 20px 64px;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: clamp(1.2rem, 3vw, 1.6rem);
+      font-weight: 700;
+      color: #ddd;
+      margin-bottom: 32px;
+      letter-spacing: 0.2px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      display: block;
+      border-radius: 14px;
+      overflow: hidden;
+      background: #1a1a1a;
+      border: 1px solid #2a2a2a;
+      text-decoration: none;
+      transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+      position: relative;
+    }
+
+    .card:hover {
+      transform: translateY(-6px) scale(1.01);
+      box-shadow: 0 16px 48px rgba(123, 97, 255, 0.3);
+      border-color: #7b61ff;
+    }
+
+    .card img {
+      width: 100%;
+      aspect-ratio: 3 / 2;
+      object-fit: cover;
+      display: block;
+      transition: opacity 0.2s;
+    }
+
+    .card:hover img {
+      opacity: 0.9;
+    }
+
+    .card-overlay {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      padding: 28px 16px 16px;
+      background: linear-gradient(to top, rgba(0,0,0,0.75) 0%, transparent 100%);
+      color: #fff;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      opacity: 0;
+      transition: opacity 0.25s;
+    }
+
+    .card:hover .card-overlay {
+      opacity: 1;
+    }
+
+    .card-overlay span {
+      background: linear-gradient(90deg, #e96cff, #7b61ff);
+      padding: 4px 12px;
+      border-radius: 20px;
+      font-size: 0.8rem;
+    }
+
+    /* Hero card — first item spans 2 columns on wide screens */
+    .card.hero {
+      grid-column: span 2;
+    }
+
+    @media (max-width: 640px) {
+      .card.hero { grid-column: span 1; }
+      .grid { grid-template-columns: 1fr; }
+    }
+
+    @media (min-width: 641px) and (max-width: 900px) {
+      .grid { grid-template-columns: repeat(2, 1fr); }
+      .card.hero { grid-column: span 2; }
+    }
+
+    footer {
+      text-align: center;
+      padding: 24px 20px;
+      color: #555;
+      font-size: 0.85rem;
+      border-top: 1px solid #1e1e1e;
+    }
+
+    footer a {
+      color: #7b61ff;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Creative Fabrica</h1>
+  <p>Thousands of unique fonts, graphics, and design resources for your projects</p>
+  <a class="cta-btn" href="https://www.creativefabrica.com/ref/22100864/" target="_blank" rel="noopener">
+    Browse all fonts →
+  </a>
+</header>
+
+<main>
+  <p class="section-title">Popular Fonts</p>
+  <div class="grid">
+
+    <a class="card hero"
+       href="https://www.creativefabrica.com/ref/22100864/"
+       target="_blank" rel="noopener">
+      <img
+        src="https://v5.airtableusercontent.com/v3/u/53/53/1778011200000/nCGP9hCdBUA_E_7RD00Lvw/yF-FyOfeGBZ9ipVs0mJUwngtknEdzeVCshpYkAQUE0ojx4wWtovy2uV4rwxb-ekGqjAqMvKwNAJ05WLjqaY-pCJqS-rXa8YfIrrv8wraTbm-riwMLvwvoP86u5CUwX3xeCxeZwv71kQFDZtXodVJzQ/3Lk74K8ukiZc-QOf8jNv8OFKV2Ieh8xSeJsglLBAEp8"
+        alt="Creative Fabrica — font catalog"
+        loading="lazy" />
+      <div class="card-overlay"><span>Browse catalog</span></div>
+    </a>
+
+    <a class="card"
+       href="https://www.creativefabrica.com/product/lightning-script/ref/22100864/"
+       target="_blank" rel="noopener">
+      <img
+        src="https://cdn.creativefabrica.com/2016/09/Lightning-Script-by-Mercurial-1.jpg"
+        alt="Lightning Script"
+        loading="lazy" />
+      <div class="card-overlay"><span>Lightning Script</span></div>
+    </a>
+
+    <a class="card"
+       href="https://www.creativefabrica.com/product/loving/ref/22100864/"
+       target="_blank" rel="noopener">
+      <img
+        src="https://cdn.creativefabrica.com/2019/07/Loving-by-Musafir-LAB-5-580x386.jpg"
+        alt="Loving Font"
+        loading="lazy" />
+      <div class="card-overlay"><span>Loving</span></div>
+    </a>
+
+    <a class="card"
+       href="https://www.creativefabrica.com/product/anastasia-11/ref/22100864/"
+       target="_blank" rel="noopener">
+      <img
+        src="https://cdn.creativefabrica.com/2021/09/22/Anastasia-Fonts-17696695-2-580x387.png"
+        alt="Anastasia Font"
+        loading="lazy" />
+      <div class="card-overlay"><span>Anastasia</span></div>
+    </a>
+
+    <a class="card"
+       href="https://www.creativefabrica.com/product/ladybug-51/ref/22100864/?sharedfrom=pdp"
+       target="_blank" rel="noopener">
+      <img
+        src="https://cdn.creativefabrica.com/2026/03/05/Ladybug-Fonts-144029659-2-580x387.png"
+        alt="Ladybug Font"
+        loading="lazy" />
+      <div class="card-overlay"><span>Ladybug</span></div>
+    </a>
+
+    <a class="card"
+       href="https://www.creativefabrica.com/product/disney-26/ref/22100864/?sharedfrom=pdp"
+       target="_blank" rel="noopener">
+      <img
+        src="https://cdn.creativefabrica.com/2024/07/22/Disney-Fonts-102386042-6-580x387.png"
+        alt="Disney Font"
+        loading="lazy" />
+      <div class="card-overlay"><span>Disney</span></div>
+    </a>
+
+    <a class="card"
+       href="https://www.creativefabrica.com/product/thick-black-3/ref/22100864/?sharedfrom=pdp"
+       target="_blank" rel="noopener">
+      <img
+        src="https://cdn.creativefabrica.com/2025/04/15/Thick-Black-Fonts-119946560-1-1-580x386.jpg"
+        alt="Thick Black Font"
+        loading="lazy" />
+      <div class="card-overlay"><span>Thick Black</span></div>
+    </a>
+
+    <a class="card"
+       href="https://www.creativefabrica.com/product/praise-11/ref/22100864/?sharedfrom=pdp"
+       target="_blank" rel="noopener">
+      <img
+        src="https://cdn.creativefabrica.com/2026/02/09/Praise-Fonts-142081373-6-580x387.jpg"
+        alt="Praise Font"
+        loading="lazy" />
+      <div class="card-overlay"><span>Praise</span></div>
+    </a>
+
+  </div>
+</main>
+
+<footer>
+  <p>Affiliate site &nbsp;·&nbsp; <a href="https://www.creativefabrica.com/ref/22100864/" target="_blank" rel="noopener">creativefabrica.com</a></p>
+</footer>
+
+</body>
+</html>
